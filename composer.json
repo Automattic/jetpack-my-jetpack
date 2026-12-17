@@ -19,7 +19,7 @@
 		"automattic/jetpack-constants": "^4.0.1",
 		"automattic/jetpack-plans": "^0.17.0",
 		"automattic/jetpack-status": "^7.1.4",
-		"automattic/jetpack-sync": "^5.9.0",
+		"automattic/jetpack-sync": "^5.9.1-alpha",
 		"automattic/jetpack-protect-status": "^0.11.4",
 		"automattic/jetpack-wp-build-polyfills": "^0.8.4"
 	},
