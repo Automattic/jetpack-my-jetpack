@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Removed
 - Remove obsolete guards and fallbacks.
 
+### Fixed
+- Format plan, feature, plugin, theme, and threat counts with locale-aware number separators.
+
 ## [6.25.0] - 2026-12-28
 ### Added
 - Features: Offer Start for free on Search where the host sells its upgrade and the plan can't run it. [#56483]
