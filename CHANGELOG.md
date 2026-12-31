@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Format plan, feature, plugin, theme, and threat counts with locale-aware number separators.
 - Jetpack AI page: Hide the request usage while Jetpack AI is turned off.
+- Protect: Hide Scan results on sites where the Protect page offers only a Scan upgrade.
 
 ## [6.25.0] - 2026-12-28
 ### Added
